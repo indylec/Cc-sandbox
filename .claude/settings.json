@@ -1,0 +1,19 @@
+{
+  "description": "Claude Code settings for the sandbox repository",
+  "permissions": {
+    "allowedDirectories": [],
+    "blockedDirectories": [],
+    "allowedCommands": [],
+    "blockedCommands": []
+  },
+  "behavior": {
+    "autoReadContext": true,
+    "respectGitignore": true
+  },
+  "commands": {
+    "enabled": true
+  },
+  "hooks": {
+    "enabled": false
+  }
+}
